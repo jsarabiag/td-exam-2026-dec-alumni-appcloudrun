@@ -42,5 +42,5 @@ jobs:
             --platform=managed \
             --allow-unauthenticated \
             --port=8080 \
-            --set-env-vars VERSION=2.0-javiersarabia
+            --set-env-vars VERSION=2.0-javiersarabia \
             --memory 256Mi
